@@ -1,5 +1,9 @@
 # Timeline Studio
 
+[**Open Timeline Studio**](https://swetlana-ai.github.io/timeline-studio/)
+
+![Timeline Studio preview](https://raw.githubusercontent.com/Swetlana-AI/Swetlana-AI/main/previews/timeline-studio.png)
+
 **A free, minimalist, interactive timeline maker with AI-friendly JSON import and SVG, PNG, CSV and Markdown export.**
 
 Create, explore and publish chronological timelines directly in your browser. Timeline Studio is a standalone HTML app built with vanilla JavaScript, CSS and SVG. No accounts, installation, API keys, backend or external libraries required.
@@ -20,7 +24,7 @@ Create, explore and publish chronological timelines directly in your browser. Ti
 
 ## Getting started
 
-Open the hosted GitHub Pages site, or download `timeline.html` and open it directly in a modern browser.
+Open the hosted GitHub Pages site, or download `index.html` and open it directly in a modern browser.
 
 | Action | Control |
 | --- | --- |
@@ -110,12 +114,12 @@ Data exports include the complete timeline. SVG and PNG capture the current visi
 
 ## Self-hosting on GitHub Pages
 
-1. Add `timeline.html` to your GitHub repository and rename it to `index.html` to make it the default landing page.
+1. Place `index.html` at the root of your repository.
 2. In the repository settings, open **Pages**.
 3. Choose **Deploy from a branch**, select your publishing branch and the root directory, then save.
 4. Open the published URL once deployment completes.
 
-No build step, package manager or server configuration is needed. You can also keep the original filename and access it directly at `/timeline.html` on your published site.
+No build step, package manager or server configuration is needed.
 
 ## Privacy and storage
 
